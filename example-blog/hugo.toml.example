@@ -1,0 +1,17 @@
+baseURL = 'https://YOUR_USERNAME.github.io/YOUR_TECH_REPO/'
+defaultContentLanguage = 'en'
+title = 'My Blog'
+theme = 'papermod'
+
+[params]
+  env = "production"
+  title = "My Blog"
+  description = "Notes and code snippets"
+  author = "YOUR_USERNAME"
+  showReadingTime = true
+  showShareButtons = true
+  showPostNavLinks = true
+  showTags = true
+
+[outputs]
+  home = [ "HTML", "RSS", "JSON" ]

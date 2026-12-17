@@ -1,0 +1,29 @@
+# Copy to CONFIG.yaml, fill in your values, and point Muse at it during setup.
+# CONFIG.yaml is personal; keep it out of any public repo if you prefer.
+
+github_username: YOUR_USERNAME
+
+blogs:
+  tech:
+    repo: YOUR_TECH_REPO
+    clone_path: ~/pdata/github/YOUR_TECH_REPO
+    site_url: https://YOUR_USERNAME.github.io/YOUR_TECH_REPO/
+    banner_skill: tech-blog-visual
+  personal:
+    repo: YOUR_PERSONAL_REPO
+    clone_path: ~/pdata/github/YOUR_PERSONAL_REPO
+    site_url: https://YOUR_USERNAME.github.io/YOUR_PERSONAL_REPO/
+    banner_skill: personal-blog-visual
+
+writing:
+  skill: human-writing
+  language: English
+  word_count: [1000, 2000]
+  # Optional footer appended to every post. Leave empty for none.
+  footer_markdown: ""
+
+publishing:
+  # Muse commits drafts only. Publishing needs your explicit word.
+  publish_gate: explicit
+  verify_live_page: true
+  verify_og_image: true
